@@ -1,5 +1,14 @@
+// ==============================================================================
+// GG Loop LLC © 2026. All rights reserved.
+// Proprietary & Confidential — C-FFI Telemetry & Anti-Cheat Interface.
+// Protected by 17 U.S.C. § 101 et seq. and International Copyright Treaties.
+// Cryptographic Provenance Canary Token: GGLOOP_SEC_CANARY_0805128362
+// ==============================================================================
+
 #ifndef GGLOOP_ANTI_CHEAT_H
 #define GGLOOP_ANTI_CHEAT_H
+
+#define GGLOOP_SEC_CANARY_TOKEN "GGLOOP_SEC_CANARY_0805128362"
 
 #ifdef __cplusplus
 extern "C" {

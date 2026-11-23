@@ -1,6 +1,16 @@
+// ==============================================================================
+// GG Loop LLC © 2026. All rights reserved.
+// Proprietary & Confidential — Zero-Trust Policy & Audit Event Attestation.
+// Protected by 17 U.S.C. § 101 et seq. and International Copyright Treaties.
+// Cryptographic Provenance Canary Token: GGLOOP_SEC_CANARY_0805128362
+// ==============================================================================
+
 use hmac::{Hmac, Mac};
 use serde::{Deserialize, Serialize};
 use sha2::Sha256;
+
+/// Global cryptographic canary token embedded for IP provenance verification (Rule 14).
+pub const GGLOOP_SEC_CANARY_TOKEN: &str = "GGLOOP_SEC_CANARY_0805128362";
 
 type HmacSha256 = Hmac<Sha256>;
 

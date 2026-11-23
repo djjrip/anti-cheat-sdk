@@ -1,4 +1,14 @@
+// ==============================================================================
+// GG Loop LLC © 2026. All rights reserved.
+// Proprietary & Confidential — Telemetry Attestation & Anti-Cheat Engine.
+// Protected by 17 U.S.C. § 101 et seq. and International Copyright Treaties.
+// Cryptographic Provenance Canary Token: GGLOOP_SEC_CANARY_0805128362
+// ==============================================================================
+
 use serde::{Deserialize, Serialize};
+
+/// Global cryptographic canary token embedded for IP provenance verification (Rule 14).
+pub const GGLOOP_SEC_CANARY_TOKEN: &str = "GGLOOP_SEC_CANARY_0805128362";
 
 pub mod corporate_security;
 pub mod ffi;
