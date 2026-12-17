@@ -1,7 +1,7 @@
 # GG Loop Sentry // Game Session & Playtime Telemetry SDK
 
-> **Lightweight, privacy-first, user-space game telemetry in Rust.**  
-> Accurately detects active game processes and foreground window focus without kernel drivers, admin rights, or intrusive memory inspection.
+> **Open-source playtime-verification layer powering GG LOOP's "Gaming for Groceries" (15/15 Rust tests passing).**  
+> Protects sponsor-funded grocery rewards from AFK bots using lightweight Ring-3 user-space process & foreground-focus verification—zero kernel drivers or admin rights required.
 
 [![Rust 1.75+](https://img.shields.io/badge/rust-1.75%2B-orange?logo=rust)](https://www.rust-lang.org/)
 [![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS-blue)]()
@@ -114,6 +114,15 @@ test tests::suffix_match_handles_full_path_process_names ... ok
 
 test result: ok. 15 passed; 0 failed; finished in 0.00s
 ```
+
+---
+
+## ⚡ 5-Minute Quickstart & Verified Specs
+
+1. **Add dependency** (`Cargo.toml`): `anti_cheat_sdk = { git = "https://github.com/djjrip/anti-cheat-sdk.git" }`
+2. **Run test suite locally:** `cargo test --quiet` (`15 passed; 0 failed` in `0.00s` on Rust 1.75+)
+3. **Verify active session + sign telemetry:** Call `detect_active_game(&default_games())`, check `is_process_in_foreground(&process)`, and sign the session payload via RFC 4231 HMAC-SHA256 before server submission.
+4. **Verified Footprint:** Pure user-space Ring 3 (`Win32` / `macOS` `libc`), zero kernel drivers, `<0.05%` CPU target, `rlib` + `cdylib` + `ggloop-sentry` CLI binary.
 
 ---
 
