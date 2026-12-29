@@ -22,7 +22,7 @@ Let's be 100% technically transparent:
 | ✅ **Native & Performant**: Compiles to native binary using Win32 / macOS APIs (<0.05% CPU). | ❌ Bloatware with invasive background services. |
 
 ### The Problem We Solve
-Esports reward platforms and game launchers (like [GG Loop](https://ggloop.io)) need to know:
+Esports reward platforms and game launchers (like [GG Loop](https://djjrip.github.io/anti-cheat.html)) need to know:
 1. *Is the user actively playing the game, or did they leave it running in the background to AFK farm reward points?*
 2. *Can we track active playtime without forcing gamers to install an invasive Ring-0 kernel driver that crashes their machine?*
 
@@ -126,6 +126,15 @@ test result: ok. 15 passed; 0 failed; finished in 0.00s
 
 ---
 
+## Custom Ring-3 Integration & Consulting
+
+Need lightweight user-space session telemetry, foreground-focus verification, or HMAC-signed event ingestion wired into your launcher or rewards backend? This SDK covers Ring-3 session checks (not kernel anti-cheat) and can be adapted to your stack.
+
+- **Book an integration or audit:** [djjrip.github.io/hire-now.html](https://djjrip.github.io/hire-now.html)
+- **SDK overview:** [djjrip.github.io/anti-cheat.html](https://djjrip.github.io/anti-cheat.html)
+
+---
+
 ## 📜 License
 
-MIT License. Developed by Jayson Quindao ([@djjrip](https://github.com/djjrip)) for [GG Loop LLC](https://ggloop.io).
+MIT License. Developed by Jayson Quindao ([@djjrip](https://github.com/djjrip)) for [GG Loop LLC](https://djjrip.github.io/anti-cheat.html).
